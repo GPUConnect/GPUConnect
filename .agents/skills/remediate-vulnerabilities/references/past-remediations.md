@@ -17,7 +17,7 @@ Patch idna vulnerability and rebuild agent binaries
 
 ### RELEASES.md Entry
 ```markdown
-## [v1.0.5](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.5) — Security Patch & Agent Rebuild
+## [v1.0.5](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.5) — Security Patch & Agent Rebuild
 
 **Release Date**: May 31, 2026
 
@@ -63,7 +63,7 @@ Fix backend vulnerabilities in uv.lock and update RELEASES.md
 
 ### RELEASES.md Entry
 ```markdown
-## [v1.0.6](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.6) — Security Patch & Agent Rebuild
+## [v1.0.6](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.6) — Security Patch & Agent Rebuild
 
 **Release Date**: June 24, 2026
 
@@ -145,7 +145,7 @@ Update RELEASES.md for v1.0.7 with CI fix details
 
 ### RELEASES.md Entry
 ```markdown
-## [v1.0.7](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.7) — Security Patch & Agent Rebuild Latest
+## [v1.0.7](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.7) — Security Patch & Agent Rebuild Latest
 
 **Release Date**: July 12, 2026
 

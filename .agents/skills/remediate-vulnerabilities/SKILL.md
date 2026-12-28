@@ -149,7 +149,7 @@ Open `RELEASES.md` and prepend a new release entry at the top (below the `# GPU 
 ### Template for Security Patch Release
 
 ```markdown
-## [vX.Y.Z](https://github.com/Himesh-29/GPUConnect/releases/tag/vX.Y.Z) — Security Patch & Agent Rebuild Latest
+## [vX.Y.Z](https://github.com/GPUConnect/GPUConnect/releases/tag/vX.Y.Z) — Security Patch & Agent Rebuild Latest
 
 **Release Date**: <Month Day, Year>
 

@@ -1,6 +1,6 @@
 # GPU Connect Releases
 
-## [v1.2.1](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.2.1) — Reliability, Global Config & Agent Packaging Latest
+## [v1.2.1](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.2.1) — Reliability, Global Config & Agent Packaging Latest
 
 **Release Date**: December 28, 2026
 
@@ -27,7 +27,7 @@
 
 ---
 
-## [v1.2.0](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.2.0) — Security Patch & Platform Updates
+## [v1.2.0](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.2.0) — Security Patch & Platform Updates
 
 **Release Date**: December 23, 2026
 
@@ -59,7 +59,7 @@ This release resolves all frontend dependency vulnerabilities identified by `npm
 
 ---
 
-## [v1.0.10](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.10) — Security Patch & Agent Rebuild
+## [v1.0.10](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.10) — Security Patch & Agent Rebuild
 
 **Release Date**: December 12, 2026
 
@@ -90,7 +90,7 @@ The agent packages have been recompiled to bundle the updated dependencies and a
 
 ---
 
-## [v1.0.9](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.9) — Backend Security Patch
+## [v1.0.9](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.9) — Backend Security Patch
 
 **Release Date**: August 11, 2026
 
@@ -103,7 +103,7 @@ This release is a dedicated backend security patch that resolves 4 vulnerabiliti
 
 ---
 
-## [v1.0.8](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.8) — Frontend Security Patch & Agent Rebuild
+## [v1.0.8](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.8) — Frontend Security Patch & Agent Rebuild
 
 **Release Date**: July 28, 2026
 
@@ -125,7 +125,7 @@ The agent packages have been recompiled and verified to ensure full synchronizat
 
 ---
 
-## [v1.0.7](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.7) — Security Patch & Agent Rebuild
+## [v1.0.7](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.7) — Security Patch & Agent Rebuild
 
 **Release Date**: July 12, 2026
 
@@ -151,7 +151,7 @@ The agent packages have been recompiled to bundle the updated dependencies and a
 
 ---
 
-## [v1.0.6](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.6) — Security Patch & Agent Rebuild
+## [v1.0.6](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.6) — Security Patch & Agent Rebuild
 
 **Release Date**: June 24, 2026
 
@@ -175,7 +175,7 @@ The agent packages have been recompiled to bundle the updated dependencies and a
 
 ---
 
-## [v1.0.5](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.5) — Security Patch & Agent Rebuild
+## [v1.0.5](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.5) — Security Patch & Agent Rebuild
 
 **Release Date**: May 31, 2026
 
@@ -196,7 +196,7 @@ The agent packages have been recompiled to bundle the updated dependencies and a
 
 ---
 
-## [v1.0.4](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.4) — Security Patch & Dependency Updates
+## [v1.0.4](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.4) — Security Patch & Dependency Updates
 
 **Release Date**: May 16, 2026
 
@@ -224,7 +224,7 @@ The agent packages have been recompiled and are available at [gpu-connect.vercel
 
 ---
 
-## [v1.0.3](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.3) — Real-Time Chat Streaming & UI Polish
+## [v1.0.3](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.3) — Real-Time Chat Streaming & UI Polish
 
 **Release Date**: March 13, 2026
 
@@ -290,7 +290,7 @@ Rebuilt with streaming support — available at [gpu-connect.vercel.app](https:/
 ---
 
 
-## [v1.0.2](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.2) — CI, coverage, and deployment fixes
+## [v1.0.2](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.2) — CI, coverage, and deployment fixes
 
 **Release Date**: February 15, 2026
 
@@ -322,7 +322,7 @@ Maintenance / Next Steps
 
 ---
 
-## [v1.0.1](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.1) — OAuth Fix for Chrome & Incognito
+## [v1.0.1](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.1) — OAuth Fix for Chrome & Incognito
 
 **Release Date**: February 15, 2026
 
@@ -371,7 +371,7 @@ Frontend (vercel.app) → Backend OAuth → Set session cookie (onrender.com)
 
 ---
 
-## [v1.0.0](https://github.com/Himesh-29/GPUConnect/releases/tag/v1.0.0) — Cross-Platform & Production Ready
+## [v1.0.0](https://github.com/GPUConnect/GPUConnect/releases/tag/v1.0.0) — Cross-Platform & Production Ready
 
 **Release Date**: February 14, 2026
 

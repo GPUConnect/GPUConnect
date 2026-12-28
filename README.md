@@ -1,12 +1,12 @@
 # GPU Connect - Decentralized AI Compute Marketplace
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FHimesh-29%2FGPUConnect&label=Visitors&countColor=%23263759)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FGPUConnect%2FGPUConnect&label=Visitors&countColor=%23263759)
 ![Status](https://img.shields.io/badge/Status-Beta-gold?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 ![Stack](https://img.shields.io/badge/Tech-Django%20%7C%20React%20%7C%20Ollama-black?style=flat-square)
 
 ![GPU Connect Demo — Model Marketplace, Streaming AI Playground, and Provider Analytics](docs/demo.gif)
-[![Interactive LLD](https://img.shields.io/badge/Architecture-Interactive%20LLD-blue?style=for-the-badge)](https://himesh-29.github.io/GPUConnect/gpu_connect_lld.html)
+[![Interactive LLD](https://img.shields.io/badge/Architecture-Interactive%20LLD-blue?style=for-the-badge)](https://gpuconnect.github.io/GPUConnect/gpu_connect_lld.html)
 
 **GPU Connect** is a decentralized compute marketplace that pairs AI inference workloads with idle GPU nodes over WebSockets, enabling live model discovery, streaming LLM responses, and automated credit settlement.
 
@@ -84,7 +84,7 @@ For fast daily development, use `uv sync` and `npm install` (runs with SQLite an
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Himesh-29/GPUConnect.git
+git clone https://github.com/GPUConnect/GPUConnect.git
 cd GPUConnect
 ```
 

@@ -441,7 +441,7 @@ Monitor your nodes:
 
 For issues, check:
 - The agent logs (commands above)
-- [GitHub Issues](https://github.com/Himesh-29/GPUConnect/issues)
+- [GitHub Issues](https://github.com/GPUConnect/GPUConnect/issues)
 - Dashboard → Provider tab for node status
 
 Happy computing! 
