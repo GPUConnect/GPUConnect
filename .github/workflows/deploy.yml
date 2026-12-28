@@ -33,10 +33,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # Manual dispatch always passes the gate
+          # Manual dispatch is only allowed for repository admins
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "approved=true" >> $GITHUB_OUTPUT
-            echo "Manual dispatch — proceeding with deployment"
+            PERM=$(gh api "/repos/${{ github.repository }}/collaborators/${{ github.actor }}/permission" --jq '.permission' 2>/dev/null || echo "none")
+            if [ "$PERM" = "admin" ]; then
+              echo "approved=true" >> $GITHUB_OUTPUT
+              echo "Manual dispatch by admin (${{ github.actor }}) — proceeding with deployment"
+            else
+              echo "approved=false" >> $GITHUB_OUTPUT
+              echo "Manual dispatch denied: ${{ github.actor }} has '$PERM' permission (admin required)"
+            fi
             exit 0
           fi
           if [ "${{ github.event.workflow_run.conclusion }}" != "success" ]; then
