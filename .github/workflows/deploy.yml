@@ -1,7 +1,7 @@
 name: Deploy to Vercel & Render
 
 # ─────────────────────────────────────────────────────────────────
-# This workflow deploys ONLY after the "Test & Code Quality" workflow succeeds on main, OR when manually triggered.
+# This workflow deploys ONLY after BOTH "Test & Code Quality" and "Security Scan" succeed on main, OR when manually triggered.
 # Auto-deploy on Vercel and Render is DISABLED via:
 #   • frontend/vercel.json  →  "git": { "deploymentEnabled": false }
 #   • render.yaml           →  autoDeploy: false
@@ -10,7 +10,7 @@ name: Deploy to Vercel & Render
 
 on:
   workflow_run:
-    workflows: [Test & Code Quality]
+    workflows: [Test & Code Quality, Security Scan]
     types: [completed]
     branches: [main]
   workflow_dispatch:   # Allow manual trigger for testing
@@ -30,6 +30,8 @@ jobs:
     steps:
       - name: Check workflow status
         id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           # Manual dispatch always passes the gate
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
@@ -39,11 +41,26 @@ jobs:
           fi
           if [ "${{ github.event.workflow_run.conclusion }}" != "success" ]; then
             echo "approved=false" >> $GITHUB_OUTPUT
-            echo "Quality checks failed — blocking deployment"
-          else
-            echo "approved=true" >> $GITHUB_OUTPUT
-            echo "Quality gates passed — proceeding with deployment"
+            echo "Triggering workflow (${{ github.event.workflow_run.name }}) did not succeed — blocking deployment"
+            exit 0
           fi
+
+          HEAD_SHA="${{ github.event.workflow_run.head_sha }}"
+          RUNS_JSON=$(gh api "/repos/${{ github.repository }}/actions/runs?head_sha=${HEAD_SHA}&branch=main")
+
+          for WF in "Test & Code Quality" "Security Scan"; do
+            STATUS=$(echo "$RUNS_JSON" | jq -r --arg wf "$WF" '[.workflow_runs[] | select(.name == $wf)] | sort_by(.created_at) | last | .status // "missing"')
+            CONCLUSION=$(echo "$RUNS_JSON" | jq -r --arg wf "$WF" '[.workflow_runs[] | select(.name == $wf)] | sort_by(.created_at) | last | .conclusion // "none"')
+            echo "$WF -> status=$STATUS conclusion=$CONCLUSION"
+            if [ "$STATUS" != "completed" ] || [ "$CONCLUSION" != "success" ]; then
+              echo "approved=false" >> $GITHUB_OUTPUT
+              echo "Waiting on or blocked by '$WF' (status=$STATUS, conclusion=$CONCLUSION)"
+              exit 0
+            fi
+          done
+
+          echo "approved=true" >> $GITHUB_OUTPUT
+          echo "Both Test & Code Quality and Security Scan passed — proceeding with deployment"
 
   # ─────────────────────────────────────────────
   # Deploy frontend to Vercel (via CLI)
