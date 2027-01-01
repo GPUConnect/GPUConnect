@@ -1,0 +1,23 @@
+repos:
+  - repo: local
+    hooks:
+      -   id: pip-audit
+          name: pip audit (backend)
+          entry: uvx pip-audit --disable-pip --no-deps -r backend/requirements.txt
+          language: system
+          files: ^backend/(requirements\.txt|uv\.lock|pyproject\.toml)$
+          pass_filenames: false
+
+  - repo: local
+    hooks:
+      -   id: npm-audit
+          name: npm audit (frontend)
+          entry: npm --prefix frontend audit --audit-level=high --omit=dev
+          language: system
+          files: ^frontend/(package\.json|package-lock\.json)$
+          pass_filenames: false
+
+ci:
+  # Leave pip-audit to only run locally and not in CI
+  # pre-commit.ci does not allow network calls
+  skip: [pip-audit, npm-audit]

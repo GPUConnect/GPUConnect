@@ -145,3 +145,22 @@ Automated via GitHub Actions (`.github/workflows/`):
 - **Bandit**: Scans Python source code for insecure coding patterns (e.g., `eval()`, SQL injection, `shell=True`, weak hashes).
 - **Gitleaks**: Scans files and Git history for accidentally committed API keys, tokens, or passwords.
 - **pip-audit / npm audit / Trivy**: Checks Python and Node.js dependencies/lockfiles for known CVE vulnerabilities.
+
+### Pre-commit Hooks (Local)
+
+This repository includes a [`.pre-commit-config.yaml`](.pre-commit-config.yaml) configured with [pre-commit](https://pre-commit.com/) to run `pip-audit` (for `backend/requirements.txt`) and `npm audit` (for `frontend/package-lock.json`) locally whenever dependency files change.
+
+To enable it locally before committing:
+
+```bash
+# Cross-platform (recommended, since backend uses uv)
+uv tool install pre-commit
+
+# Or via OS package managers:
+# macOS:   brew install pre-commit
+# Linux:   sudo apt install pre-commit   (or: pipx install pre-commit)
+# Windows: choco install pre-commit      (or: winget install pre-commit)
+
+# Enable the hook in this repo
+uvx pre-commit install       # or: pre-commit install
+```
